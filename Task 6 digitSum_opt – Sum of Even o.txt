@@ -1,0 +1,38 @@
+Task 6: digitSum_opt – Sum of Even or Odd Digit
+
+import java.util.Scanner;
+
+public class DigitSum {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter number: ");
+        int num = sc.nextInt();
+
+        System.out.print("Enter choice (1-Even, 2-Odd): ");
+        int choice = sc.nextInt();
+
+        int sum = 0;
+
+        while (num > 0) {
+            int digit = num % 10;
+
+            if (choice == 1 && digit % 2 == 0)
+                sum += digit;
+            else if (choice == 2 && digit % 2 != 0)
+                sum += digit;
+
+            num = num / 10;
+        }
+
+        System.out.println("Sum = " + sum);
+    }
+}
+
+
+output
+Enter number: 123456
+Enter choice (1-Even, 2-Odd): 1
+Sum = 12
+
+=== Code Execution Successful ===
